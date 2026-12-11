@@ -1,915 +1,519 @@
 {
-  "feed_timestamp": 1796884297,
-  "total_vehicles": 293,
+  "feed_timestamp": 1796977138,
+  "total_vehicles": 171,
   "vehicles": [
     {
-      "vehicle_id": "69376",
+      "vehicle_id": "69378",
       "route_id": 19563,
-      "latitude": 19.3891,
-      "longitude": -99.04955,
+      "latitude": 19.38972,
+      "longitude": -99.05847,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69375",
-      "route_id": 19563,
-      "latitude": 19.38929,
-      "longitude": -99.05815,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70014",
-      "route_id": 20016,
-      "latitude": 19.3854,
-      "longitude": -99.04588,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69382",
-      "route_id": 19470,
-      "latitude": 19.47979,
-      "longitude": -99.06438,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69393",
-      "route_id": 26892,
-      "latitude": 19.39438,
-      "longitude": -99.14056,
+      "route_id": 19563,
+      "latitude": 19.38962,
+      "longitude": -99.0583,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69390",
       "route_id": 19566,
-      "latitude": 19.38994,
-      "longitude": -99.05902,
+      "latitude": 19.38977,
+      "longitude": -99.05875,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69386",
-      "route_id": 19562,
-      "latitude": 19.38972,
-      "longitude": -99.05968,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69385",
-      "route_id": 19471,
-      "latitude": 19.4713,
-      "longitude": -99.07085,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69392",
       "route_id": 19563,
-      "latitude": 19.38775,
-      "longitude": -99.05618,
+      "latitude": 19.3897,
+      "longitude": -99.05862,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69391",
-      "route_id": 19562,
-      "latitude": 19.39139,
-      "longitude": -99.04724,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69893",
-      "route_id": 19576,
-      "latitude": 19.47697,
-      "longitude": -99.12168,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69397",
-      "route_id": 26892,
-      "latitude": 19.39436,
-      "longitude": -99.14047,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69395",
-      "route_id": 19566,
-      "latitude": 19.38987,
-      "longitude": -99.05885,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69394",
-      "route_id": 19563,
-      "latitude": 19.38992,
-      "longitude": -99.059,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69957",
-      "route_id": 20932,
-      "latitude": 19.36286,
-      "longitude": -99.1826,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70105",
-      "route_id": 19563,
-      "latitude": 19.38692,
-      "longitude": -99.05982,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70104",
-      "route_id": 26892,
-      "latitude": 19.39326,
-      "longitude": -99.13235,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69400",
-      "route_id": 19563,
-      "latitude": 19.38978,
-      "longitude": -99.05817,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69399",
-      "route_id": 19562,
-      "latitude": 19.39184,
-      "longitude": -99.05933,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69912",
-      "route_id": 19577,
-      "latitude": 19.4239,
-      "longitude": -99.18066,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69463",
-      "route_id": 19492,
-      "latitude": 19.49965,
-      "longitude": -99.11922,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69693",
-      "route_id": 19566,
-      "latitude": 19.38575,
-      "longitude": -99.0532,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70111",
-      "route_id": 19562,
-      "latitude": 19.39338,
-      "longitude": -99.13215,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70110",
-      "route_id": 19563,
-      "latitude": 19.38689,
-      "longitude": -99.05984,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69459",
+      "vehicle_id": "69461",
       "route_id": 19499,
-      "latitude": 19.49948,
-      "longitude": -99.11988,
+      "latitude": 19.50039,
+      "longitude": -99.11899,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70109",
-      "route_id": 19563,
-      "latitude": 19.38667,
-      "longitude": -99.05981,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "70108",
-      "route_id": 19564,
-      "latitude": 19.38653,
-      "longitude": -99.05988,
+      "route_id": 19563,
+      "latitude": 19.387,
+      "longitude": -99.05971,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69962",
-      "route_id": 20932,
-      "latitude": 19.32094,
-      "longitude": -99.1883,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69961",
-      "route_id": 19499,
-      "latitude": 19.29377,
-      "longitude": -99.18053,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "70107",
-      "route_id": 26892,
-      "latitude": 19.402,
-      "longitude": -99.18728,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70079",
-      "route_id": 19564,
-      "latitude": 19.38675,
-      "longitude": -99.05998,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70077",
-      "route_id": 19563,
-      "latitude": 19.38708,
-      "longitude": -99.0598,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69919",
-      "route_id": 19579,
-      "latitude": 19.44014,
-      "longitude": -99.14327,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69923",
-      "route_id": 19577,
-      "latitude": 19.45999,
-      "longitude": -99.12805,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69706",
-      "route_id": 19564,
-      "latitude": 19.38914,
-      "longitude": -99.05927,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69705",
       "route_id": 19566,
-      "latitude": 19.38847,
-      "longitude": -99.05951,
+      "latitude": 19.38695,
+      "longitude": -99.05982,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69472",
+      "vehicle_id": "70078",
+      "route_id": 19566,
+      "latitude": 19.38691,
+      "longitude": -99.05996,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "69474",
       "route_id": 19499,
-      "latitude": 19.49921,
-      "longitude": -99.1195,
+      "latitude": 19.49952,
+      "longitude": -99.11957,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69703",
-      "route_id": 19564,
-      "latitude": 19.38891,
-      "longitude": -99.05795,
+      "vehicle_id": "69473",
+      "route_id": 19492,
+      "latitude": 19.49907,
+      "longitude": -99.11992,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "69471",
+      "route_id": 19491,
+      "latitude": 19.36452,
+      "longitude": -99.1819,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69470",
       "route_id": 19499,
-      "latitude": 19.50038,
-      "longitude": -99.11918,
+      "latitude": 19.50042,
+      "longitude": -99.11904,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69469",
-      "route_id": 20875,
-      "latitude": 19.49932,
-      "longitude": -99.11906,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69701",
-      "route_id": 19563,
-      "latitude": 19.38922,
-      "longitude": -99.05925,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69700",
-      "route_id": 19564,
-      "latitude": 19.38867,
-      "longitude": -99.05939,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69699",
-      "route_id": 19564,
-      "latitude": 19.3886,
-      "longitude": -99.0575,
+      "route_id": 19566,
+      "latitude": 19.38885,
+      "longitude": -99.05934,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69925",
-      "route_id": 19576,
-      "latitude": 19.4888,
-      "longitude": -99.12815,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69926",
-      "route_id": 19577,
-      "latitude": 19.43987,
-      "longitude": -99.14364,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69970",
-      "route_id": 20931,
-      "latitude": 19.2837,
-      "longitude": -99.17548,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69465",
       "route_id": 19499,
-      "latitude": 19.49944,
-      "longitude": -99.11958,
+      "latitude": 19.49973,
+      "longitude": -99.11941,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69696",
       "route_id": 19563,
-      "latitude": 19.38857,
-      "longitude": -99.05946,
+      "latitude": 19.38932,
+      "longitude": -99.05932,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69928",
-      "route_id": 19577,
-      "latitude": 19.46122,
-      "longitude": -99.1276,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69545",
-      "route_id": 19559,
-      "latitude": 19.48722,
-      "longitude": -99.09321,
+      "route_id": 20211,
+      "latitude": 19.48689,
+      "longitude": -99.09246,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69929",
-      "route_id": 19579,
-      "latitude": 19.48252,
-      "longitude": -99.11452,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69546",
-      "route_id": 19559,
-      "latitude": 19.48711,
-      "longitude": -99.09271,
+      "route_id": 20211,
+      "latitude": 19.48681,
+      "longitude": -99.0926,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "69931",
+      "route_id": 19578,
+      "latitude": 19.42621,
+      "longitude": -99.19422,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69548",
-      "route_id": 19559,
-      "latitude": 19.4872,
-      "longitude": -99.09355,
+      "route_id": 20211,
+      "latitude": 19.48672,
+      "longitude": -99.09221,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69549",
-      "route_id": 19559,
-      "latitude": 19.48696,
-      "longitude": -99.09288,
+      "route_id": 20211,
+      "latitude": 19.48698,
+      "longitude": -99.09226,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69550",
-      "route_id": 19558,
-      "latitude": 19.36748,
-      "longitude": -99.10883,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69552",
       "route_id": 19559,
-      "latitude": 19.48693,
-      "longitude": -99.09274,
+      "latitude": 19.48744,
+      "longitude": -99.09244,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69717",
-      "route_id": 19564,
-      "latitude": 19.3888,
-      "longitude": -99.05778,
+      "route_id": 19566,
+      "latitude": 19.38864,
+      "longitude": -99.05944,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69716",
-      "route_id": 19564,
-      "latitude": 19.3887,
-      "longitude": -99.05764,
+      "vehicle_id": "69485",
+      "route_id": 19499,
+      "latitude": 19.49968,
+      "longitude": -99.11984,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69483",
-      "route_id": 19500,
-      "latitude": 19.34689,
-      "longitude": -99.18765,
+      "vehicle_id": "69484",
+      "route_id": 19492,
+      "latitude": 19.50059,
+      "longitude": -99.11902,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69715",
       "route_id": 19566,
-      "latitude": 19.38974,
-      "longitude": -99.05922,
+      "latitude": 19.38879,
+      "longitude": -99.05951,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69482",
       "route_id": 19499,
-      "latitude": 19.49999,
-      "longitude": -99.11968,
+      "latitude": 19.49929,
+      "longitude": -99.11911,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69481",
-      "route_id": 19492,
-      "latitude": 19.49939,
-      "longitude": -99.11935,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69713",
-      "route_id": 19563,
-      "latitude": 19.38908,
-      "longitude": -99.05931,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69712",
-      "route_id": 19566,
-      "latitude": 19.38901,
-      "longitude": -99.0593,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69480",
-      "route_id": 19500,
-      "latitude": 19.46256,
-      "longitude": -99.14394,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69711",
-      "route_id": 19563,
-      "latitude": 19.38911,
-      "longitude": -99.05929,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69477",
       "route_id": 19499,
-      "latitude": 19.49877,
-      "longitude": -99.11994,
+      "latitude": 19.49924,
+      "longitude": -99.11947,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69709",
-      "route_id": 19566,
-      "latitude": 19.38913,
-      "longitude": -99.05936,
+      "vehicle_id": "69710",
+      "route_id": 19563,
+      "latitude": 19.38899,
+      "longitude": -99.0593,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69554",
-      "route_id": 19559,
-      "latitude": 19.48726,
-      "longitude": -99.09288,
+      "vehicle_id": "69478",
+      "route_id": 19499,
+      "latitude": 19.49972,
+      "longitude": -99.11925,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69476",
-      "route_id": 19499,
-      "latitude": 19.49944,
-      "longitude": -99.11903,
+      "route_id": 19492,
+      "latitude": 19.50003,
+      "longitude": -99.11957,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69708",
-      "route_id": 19566,
-      "latitude": 19.38901,
-      "longitude": -99.05808,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69707",
-      "route_id": 19566,
-      "latitude": 19.38865,
-      "longitude": -99.05935,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69557",
       "route_id": 19559,
-      "latitude": 19.48724,
-      "longitude": -99.09222,
+      "latitude": 19.48661,
+      "longitude": -99.09206,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69559",
-      "route_id": 20211,
-      "latitude": 19.487,
-      "longitude": -99.09266,
+      "route_id": 19559,
+      "latitude": 19.48687,
+      "longitude": -99.09287,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69562",
       "route_id": 20211,
-      "latitude": 19.48676,
-      "longitude": -99.09223,
+      "latitude": 19.48678,
+      "longitude": -99.09229,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69608",
       "route_id": 19566,
-      "latitude": 19.38818,
-      "longitude": -99.06004,
+      "latitude": 19.38806,
+      "longitude": -99.05997,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "70131",
+      "vehicle_id": "69606",
+      "route_id": 19566,
+      "latitude": 19.38782,
+      "longitude": -99.06,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "70128",
       "route_id": 19492,
-      "latitude": 19.49998,
-      "longitude": -99.11887,
+      "latitude": 19.49921,
+      "longitude": -99.11956,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69607",
-      "route_id": 19564,
-      "latitude": 19.38812,
-      "longitude": -99.05946,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70129",
-      "route_id": 19499,
-      "latitude": 19.49949,
-      "longitude": -99.11977,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69722",
-      "route_id": 19563,
-      "latitude": 19.38911,
-      "longitude": -99.05824,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69719",
       "route_id": 19566,
-      "latitude": 19.3885,
-      "longitude": -99.05948,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69563",
-      "route_id": 19558,
-      "latitude": 19.46117,
-      "longitude": -99.1052,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69718",
-      "route_id": 19563,
-      "latitude": 19.38916,
+      "latitude": 19.38944,
       "longitude": -99.05924,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "69490",
+      "route_id": 19499,
+      "latitude": 19.50032,
+      "longitude": -99.11903,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "69563",
+      "route_id": 19559,
+      "latitude": 19.48717,
+      "longitude": -99.09287,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69564",
-      "route_id": 19558,
-      "latitude": 19.50339,
-      "longitude": -99.08716,
+      "route_id": 19559,
+      "latitude": 19.48722,
+      "longitude": -99.09313,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69565",
       "route_id": 19559,
-      "latitude": 19.4872,
-      "longitude": -99.09333,
+      "latitude": 19.48721,
+      "longitude": -99.09319,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69566",
-      "route_id": 19559,
-      "latitude": 19.48711,
-      "longitude": -99.09312,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69486",
+      "vehicle_id": "69487",
       "route_id": 19499,
-      "latitude": 19.49981,
-      "longitude": -99.11955,
+      "latitude": 19.50033,
+      "longitude": -99.11897,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69567",
       "route_id": 19559,
-      "latitude": 19.48702,
-      "longitude": -99.09296,
+      "latitude": 19.48686,
+      "longitude": -99.0935,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69568",
       "route_id": 19559,
-      "latitude": 19.48698,
-      "longitude": -99.0928,
+      "latitude": 19.48707,
+      "longitude": -99.09271,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69569",
-      "route_id": 20211,
-      "latitude": 19.48759,
-      "longitude": -99.09356,
+      "route_id": 19559,
+      "latitude": 19.48709,
+      "longitude": -99.09288,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69570",
-      "route_id": 20211,
-      "latitude": 19.48688,
-      "longitude": -99.09249,
+      "route_id": 19559,
+      "latitude": 19.48819,
+      "longitude": -99.09319,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69571",
-      "route_id": 20211,
-      "latitude": 19.48686,
-      "longitude": -99.0924,
+      "route_id": 19559,
+      "latitude": 19.48723,
+      "longitude": -99.09296,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69572",
-      "route_id": 20211,
-      "latitude": 19.48649,
-      "longitude": -99.09396,
+      "vehicle_id": "70142",
+      "route_id": 19494,
+      "latitude": 19.50084,
+      "longitude": -99.11903,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70141",
-      "route_id": 19492,
-      "latitude": 19.50031,
-      "longitude": -99.11906,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "70136",
       "route_id": 19492,
-      "latitude": 19.4996,
-      "longitude": -99.1192,
+      "latitude": 19.4992,
+      "longitude": -99.11959,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69573",
-      "route_id": 20211,
-      "latitude": 19.48689,
-      "longitude": -99.09267,
+      "route_id": 19559,
+      "latitude": 19.48729,
+      "longitude": -99.09312,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69575",
       "route_id": 19559,
-      "latitude": 19.48682,
-      "longitude": -99.09212,
+      "latitude": 19.48731,
+      "longitude": -99.09315,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69611",
       "route_id": 19566,
-      "latitude": 19.38802,
-      "longitude": -99.06,
+      "latitude": 19.38759,
+      "longitude": -99.06004,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69610",
-      "route_id": 19566,
-      "latitude": 19.38783,
-      "longitude": -99.06,
+      "vehicle_id": "69576",
+      "route_id": 20211,
+      "latitude": 19.48708,
+      "longitude": -99.09262,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69609",
-      "route_id": 19566,
-      "latitude": 19.38842,
-      "longitude": -99.05991,
+      "vehicle_id": "70153",
+      "route_id": 19499,
+      "latitude": 19.49921,
+      "longitude": -99.11967,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69945",
-      "route_id": 20932,
-      "latitude": 19.37061,
-      "longitude": -99.18005,
+      "vehicle_id": "70151",
+      "route_id": 19492,
+      "latitude": 19.50053,
+      "longitude": -99.11911,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "70149",
+      "route_id": 19499,
+      "latitude": 19.50039,
+      "longitude": -99.11887,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "70148",
+      "route_id": 19494,
+      "latitude": 19.50106,
+      "longitude": -99.11565,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69943",
@@ -918,889 +522,529 @@
       "longitude": -99.16701,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69941",
-      "route_id": 19500,
-      "latitude": 19.28049,
-      "longitude": -99.17031,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "70154",
       "route_id": 19499,
-      "latitude": 19.4986,
-      "longitude": -99.11915,
+      "latitude": 19.49922,
+      "longitude": -99.11976,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69946",
-      "route_id": 20932,
-      "latitude": 19.31377,
-      "longitude": -99.18742,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69953",
-      "route_id": 19500,
-      "latitude": 19.28853,
-      "longitude": -99.17439,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69948",
-      "route_id": 19500,
-      "latitude": 19.31251,
-      "longitude": -99.17054,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69999",
-      "route_id": 19558,
-      "latitude": 19.44976,
-      "longitude": -99.11031,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "71108",
       "route_id": 19559,
-      "latitude": 19.48758,
-      "longitude": -99.09254,
+      "latitude": 19.48755,
+      "longitude": -99.09334,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "71180",
-      "route_id": 26269,
-      "latitude": 19.43171,
-      "longitude": -99.11498,
+      "vehicle_id": "69981",
+      "route_id": 19564,
+      "latitude": 19.38542,
+      "longitude": -99.04563,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "72629",
-      "route_id": 26269,
-      "latitude": 19.42916,
-      "longitude": -99.11474,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69814",
-      "route_id": 19455,
-      "latitude": 19.51073,
-      "longitude": -99.15713,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69815",
-      "route_id": 19456,
-      "latitude": 19.46824,
-      "longitude": -99.14391,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69979",
-      "route_id": 19558,
-      "latitude": 19.42576,
-      "longitude": -99.1114,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69817",
-      "route_id": 19455,
-      "latitude": 19.51064,
-      "longitude": -99.1576,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69818",
-      "route_id": 19456,
-      "latitude": 19.48824,
-      "longitude": -99.15144,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69982",
       "route_id": 19563,
-      "latitude": 19.38549,
-      "longitude": -99.04556,
+      "latitude": 19.38559,
+      "longitude": -99.0457,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "69983",
+      "route_id": 19559,
+      "latitude": 19.49004,
+      "longitude": -99.0918,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69820",
-      "route_id": 19455,
-      "latitude": 19.5106,
-      "longitude": -99.1578,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69985",
-      "route_id": 19564,
-      "latitude": 19.38538,
-      "longitude": -99.04563,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69821",
       "route_id": 19459,
-      "latitude": 19.51082,
-      "longitude": -99.15732,
+      "latitude": 19.51086,
+      "longitude": -99.15762,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69822",
-      "route_id": 19460,
-      "latitude": 19.43774,
-      "longitude": -99.1479,
+      "route_id": 19459,
+      "latitude": 19.51004,
+      "longitude": -99.15952,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69987",
-      "route_id": 19567,
-      "latitude": 19.39692,
-      "longitude": -99.05653,
+      "route_id": 19566,
+      "latitude": 19.38547,
+      "longitude": -99.04559,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69988",
       "route_id": 19564,
-      "latitude": 19.38546,
-      "longitude": -99.04561,
+      "latitude": 19.38555,
+      "longitude": -99.04575,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "71152",
-      "route_id": 19583,
-      "latitude": 19.48342,
-      "longitude": -99.11927,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69823",
-      "route_id": 19460,
-      "latitude": 19.42554,
-      "longitude": -99.14944,
+      "route_id": 19459,
+      "latitude": 19.50998,
+      "longitude": -99.15947,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69825",
-      "route_id": 19460,
-      "latitude": 19.39571,
-      "longitude": -99.15601,
+      "route_id": 19459,
+      "latitude": 19.51013,
+      "longitude": -99.15955,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69991",
-      "route_id": 19564,
-      "latitude": 19.38563,
-      "longitude": -99.04587,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69992",
+      "vehicle_id": "69989",
       "route_id": 19559,
-      "latitude": 19.49004,
-      "longitude": -99.09161,
+      "latitude": 19.49005,
+      "longitude": -99.09184,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "71207",
-      "route_id": 19519,
-      "latitude": 19.42272,
-      "longitude": -99.09214,
+      "vehicle_id": "69990",
+      "route_id": 19564,
+      "latitude": 19.3855,
+      "longitude": -99.04577,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "69828",
+      "route_id": 19459,
+      "latitude": 19.51032,
+      "longitude": -99.15849,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69829",
-      "route_id": 19459,
-      "latitude": 19.51102,
-      "longitude": -99.15845,
+      "route_id": 19457,
+      "latitude": 19.51048,
+      "longitude": -99.15815,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69826",
-      "route_id": 19459,
-      "latitude": 19.5109,
-      "longitude": -99.16015,
+      "route_id": 19457,
+      "latitude": 19.51051,
+      "longitude": -99.15803,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "74963",
-      "route_id": 26268,
-      "latitude": 19.43812,
-      "longitude": -99.15041,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69827",
       "route_id": 19459,
-      "latitude": 19.51015,
-      "longitude": -99.15913,
+      "latitude": 19.51064,
+      "longitude": -99.15804,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69836",
-      "route_id": 19457,
-      "latitude": 19.51033,
-      "longitude": -99.15863,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69840",
       "route_id": 19459,
-      "latitude": 19.51025,
-      "longitude": -99.1586,
+      "latitude": 19.51034,
+      "longitude": -99.15806,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69837",
-      "route_id": 19429,
-      "latitude": 19.51052,
-      "longitude": -99.15823,
+      "route_id": 19459,
+      "latitude": 19.51062,
+      "longitude": -99.15799,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69838",
-      "route_id": 19455,
-      "latitude": 19.50993,
-      "longitude": -99.15977,
+      "route_id": 19459,
+      "latitude": 19.51075,
+      "longitude": -99.15864,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69832",
-      "route_id": 19457,
-      "latitude": 19.51033,
-      "longitude": -99.15891,
+      "route_id": 19459,
+      "latitude": 19.51028,
+      "longitude": -99.15835,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "74084",
-      "route_id": 19457,
-      "latitude": 19.51043,
-      "longitude": -99.15852,
+      "route_id": 19459,
+      "latitude": 19.51044,
+      "longitude": -99.15836,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69831",
-      "route_id": 19457,
-      "latitude": 19.51054,
-      "longitude": -99.15805,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69834",
       "route_id": 19457,
-      "latitude": 19.5105,
-      "longitude": -99.15817,
+      "latitude": 19.51045,
+      "longitude": -99.15813,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "67988",
       "route_id": 19457,
-      "latitude": 19.51039,
-      "longitude": -99.15854,
+      "latitude": 19.51025,
+      "longitude": -99.159,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "67987",
+      "vehicle_id": "69845",
       "route_id": 19457,
-      "latitude": 19.51067,
-      "longitude": -99.15742,
+      "latitude": 19.51052,
+      "longitude": -99.1586,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69850",
-      "route_id": 19459,
-      "latitude": 19.51014,
-      "longitude": -99.15894,
+      "route_id": 19457,
+      "latitude": 19.51008,
+      "longitude": -99.15938,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "74669",
-      "route_id": 27054,
-      "latitude": 19.42134,
-      "longitude": -99.09164,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69851",
-      "route_id": 19457,
-      "latitude": 19.51081,
-      "longitude": -99.15768,
+      "route_id": 19459,
+      "latitude": 19.51025,
+      "longitude": -99.15867,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69848",
-      "route_id": 19459,
+      "route_id": 19455,
       "latitude": 19.51045,
-      "longitude": -99.15818,
+      "longitude": -99.15829,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69849",
-      "route_id": 19457,
-      "latitude": 19.51022,
-      "longitude": -99.15902,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "74651",
-      "route_id": 27055,
-      "latitude": 19.42259,
-      "longitude": -99.09251,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "74660",
-      "route_id": 27055,
-      "latitude": 19.42267,
-      "longitude": -99.09244,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69843",
       "route_id": 19457,
-      "latitude": 19.51034,
-      "longitude": -99.15833,
+      "latitude": 19.51049,
+      "longitude": -99.1582,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69844",
-      "route_id": 19459,
-      "latitude": 19.51025,
-      "longitude": -99.15886,
+      "route_id": 19457,
+      "latitude": 19.51028,
+      "longitude": -99.15872,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69841",
       "route_id": 19457,
-      "latitude": 19.5105,
-      "longitude": -99.1581,
+      "latitude": 19.51038,
+      "longitude": -99.15842,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69842",
-      "route_id": 19457,
-      "latitude": 19.51014,
-      "longitude": -99.15899,
+      "route_id": 19459,
+      "latitude": 19.51031,
+      "longitude": -99.15858,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69857",
-      "route_id": 19459,
-      "latitude": 19.51008,
-      "longitude": -99.1593,
+      "route_id": 19455,
+      "latitude": 19.51013,
+      "longitude": -99.1591,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69858",
-      "route_id": 19457,
-      "latitude": 19.50992,
-      "longitude": -99.15939,
+      "route_id": 19459,
+      "latitude": 19.51023,
+      "longitude": -99.15874,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "75082",
-      "route_id": 27055,
-      "latitude": 19.42275,
-      "longitude": -99.09238,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69855",
-      "route_id": 19457,
-      "latitude": 19.51027,
-      "longitude": -99.15888,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69856",
-      "route_id": 19455,
-      "latitude": 19.51027,
-      "longitude": -99.15871,
+      "route_id": 19429,
+      "latitude": 19.51047,
+      "longitude": -99.1583,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69861",
-      "route_id": 19456,
-      "latitude": 19.5016,
-      "longitude": -99.15645,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69862",
-      "route_id": 19460,
-      "latitude": 19.5251,
-      "longitude": -99.16742,
+      "route_id": 19457,
+      "latitude": 19.5104,
+      "longitude": -99.15817,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69859",
-      "route_id": 19455,
-      "latitude": 19.51082,
-      "longitude": -99.16013,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69860",
       "route_id": 19459,
-      "latitude": 19.51007,
-      "longitude": -99.15937,
+      "latitude": 19.51011,
+      "longitude": -99.15928,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "73390",
-      "route_id": 27371,
-      "latitude": 19.41958,
-      "longitude": -99.09286,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70493",
-      "route_id": 19459,
-      "latitude": 19.51,
-      "longitude": -99.15939,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69852",
-      "route_id": 19457,
-      "latitude": 19.51013,
-      "longitude": -99.15925,
+      "route_id": 19459,
+      "latitude": 19.51027,
+      "longitude": -99.1587,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "69853",
+      "route_id": 19459,
+      "latitude": 19.51066,
+      "longitude": -99.15814,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69868",
-      "route_id": 19457,
-      "latitude": 19.51016,
-      "longitude": -99.15892,
+      "route_id": 19455,
+      "latitude": 19.51041,
+      "longitude": -99.15818,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69869",
-      "route_id": 19457,
-      "latitude": 19.51053,
-      "longitude": -99.16006,
+      "route_id": 19429,
+      "latitude": 19.51017,
+      "longitude": -99.15881,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69866",
-      "route_id": 19460,
-      "latitude": 19.52194,
-      "longitude": -99.16489,
+      "route_id": 19457,
+      "latitude": 19.51015,
+      "longitude": -99.15917,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69867",
       "route_id": 19459,
-      "latitude": 19.5104,
-      "longitude": -99.15868,
+      "latitude": 19.51021,
+      "longitude": -99.15891,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69872",
-      "route_id": 19460,
-      "latitude": 19.46034,
-      "longitude": -99.14392,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69873",
       "route_id": 19459,
-      "latitude": 19.51073,
-      "longitude": -99.15713,
+      "latitude": 19.5104,
+      "longitude": -99.15823,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69870",
-      "route_id": 19429,
-      "latitude": 19.51034,
-      "longitude": -99.15862,
+      "route_id": 19455,
+      "latitude": 19.51039,
+      "longitude": -99.15849,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69865",
-      "route_id": 19429,
-      "latitude": 19.51019,
-      "longitude": -99.15876,
+      "route_id": 19457,
+      "latitude": 19.51004,
+      "longitude": -99.15922,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69863",
-      "route_id": 19459,
-      "latitude": 19.51011,
-      "longitude": -99.15902,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69864",
-      "route_id": 19457,
-      "latitude": 19.51018,
-      "longitude": -99.1591,
+      "route_id": 19459,
+      "latitude": 19.51022,
+      "longitude": -99.15897,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69879",
       "route_id": 19459,
-      "latitude": 19.52551,
-      "longitude": -99.16781,
+      "latitude": 19.51074,
+      "longitude": -99.15829,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69877",
-      "route_id": 19460,
-      "latitude": 19.4971,
-      "longitude": -99.15482,
+      "route_id": 19457,
+      "latitude": 19.51023,
+      "longitude": -99.15902,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69878",
       "route_id": 19457,
-      "latitude": 19.51109,
-      "longitude": -99.16024,
+      "latitude": 19.51042,
+      "longitude": -99.15842,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69883",
       "route_id": 19459,
       "latitude": 19.51019,
-      "longitude": -99.15878,
+      "longitude": -99.15903,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69884",
       "route_id": 19459,
-      "latitude": 19.51017,
-      "longitude": -99.15988,
+      "latitude": 19.51044,
+      "longitude": -99.15845,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69881",
-      "route_id": 19457,
-      "latitude": 19.51023,
-      "longitude": -99.15899,
+      "route_id": 19455,
+      "latitude": 19.51024,
+      "longitude": -99.15879,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69882",
-      "route_id": 19429,
-      "latitude": 19.51012,
+      "route_id": 19457,
+      "latitude": 19.51011,
       "longitude": -99.15919,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69875",
       "route_id": 19457,
-      "latitude": 19.51012,
-      "longitude": -99.15916,
+      "latitude": 19.51026,
+      "longitude": -99.1588,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69876",
-      "route_id": 19460,
-      "latitude": 19.50941,
-      "longitude": -99.1595,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69874",
-      "route_id": 19459,
-      "latitude": 19.51086,
-      "longitude": -99.15746,
+      "route_id": 19457,
+      "latitude": 19.51032,
+      "longitude": -99.15836,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69885",
-      "route_id": 19456,
-      "latitude": 19.52707,
-      "longitude": -99.16892,
+      "route_id": 19429,
+      "latitude": 19.51025,
+      "longitude": -99.15858,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69615",
-      "route_id": 19559,
-      "latitude": 19.40428,
-      "longitude": -99.11373,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69613",
-      "route_id": 19559,
-      "latitude": 19.27713,
-      "longitude": -99.11834,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69617",
-      "route_id": 19559,
-      "latitude": 19.37932,
-      "longitude": -99.10971,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69623",
-      "route_id": 19559,
-      "latitude": 19.2955,
-      "longitude": -99.11449,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69648",
-      "route_id": 19558,
-      "latitude": 19.30493,
-      "longitude": -99.11227,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69364",
-      "route_id": 20015,
-      "latitude": 19.39173,
-      "longitude": -99.04787,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69363",
-      "route_id": 20015,
-      "latitude": 19.38471,
-      "longitude": -99.06051,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "74921",
-      "route_id": 20016,
-      "latitude": 19.38985,
-      "longitude": -99.05843,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69361",
       "route_id": 20016,
-      "latitude": 19.39009,
+      "latitude": 19.39007,
       "longitude": -99.05891,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69643",
-      "route_id": 19559,
-      "latitude": 19.33062,
-      "longitude": -99.11346,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69368",
-      "route_id": 20016,
-      "latitude": 19.38934,
-      "longitude": -99.05809,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69366",
-      "route_id": 20016,
-      "latitude": 19.38942,
-      "longitude": -99.05829,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69365",
-      "route_id": 20016,
-      "latitude": 19.38982,
-      "longitude": -99.05847,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69659",
@@ -1809,673 +1053,358 @@
       "longitude": -99.11124,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69373",
-      "route_id": 20016,
-      "latitude": 19.38997,
-      "longitude": -99.0587,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69655",
-      "route_id": 19559,
-      "latitude": 19.27688,
-      "longitude": -99.11842,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "74922",
-      "route_id": 20016,
-      "latitude": 19.3894,
-      "longitude": -99.05833,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70040",
-      "route_id": 19576,
-      "latitude": 19.48899,
-      "longitude": -99.11742,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69675",
-      "route_id": 19559,
-      "latitude": 19.30594,
-      "longitude": -99.11202,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69495",
-      "route_id": 19500,
-      "latitude": 19.3504,
-      "longitude": -99.18649,
+      "route_id": 19499,
+      "latitude": 19.4999,
+      "longitude": -99.11972,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69494",
-      "route_id": 19500,
-      "latitude": 19.46901,
-      "longitude": -99.13871,
+      "route_id": 19499,
+      "latitude": 19.5004,
+      "longitude": -99.11907,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69493",
-      "route_id": 19500,
-      "latitude": 19.42827,
-      "longitude": -99.16087,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69492",
       "route_id": 19499,
-      "latitude": 19.49962,
-      "longitude": -99.11888,
+      "latitude": 19.50046,
+      "longitude": -99.11892,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70054",
-      "route_id": 19577,
-      "latitude": 19.4342,
-      "longitude": -99.15204,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69499",
       "route_id": 19499,
-      "latitude": 19.49983,
-      "longitude": -99.11958,
+      "latitude": 19.49911,
+      "longitude": -99.11978,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70062",
-      "route_id": 19577,
-      "latitude": 19.45283,
-      "longitude": -99.13091,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69511",
       "route_id": 19492,
-      "latitude": 19.50056,
-      "longitude": -99.11917,
+      "latitude": 19.50061,
+      "longitude": -99.11906,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "69509",
+      "route_id": 19499,
+      "latitude": 19.49943,
+      "longitude": -99.11968,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69507",
       "route_id": 19492,
-      "latitude": 19.49887,
-      "longitude": -99.12017,
+      "latitude": 19.50052,
+      "longitude": -99.11906,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69504",
-      "route_id": 19492,
-      "latitude": 19.50056,
-      "longitude": -99.11914,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69502",
-      "route_id": 19500,
-      "latitude": 19.42329,
-      "longitude": -99.16252,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69522",
-      "route_id": 19499,
-      "latitude": 19.42955,
-      "longitude": -99.16029,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69521",
       "route_id": 19499,
-      "latitude": 19.49948,
-      "longitude": -99.11953,
+      "latitude": 19.4995,
+      "longitude": -99.11958,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69408",
-      "route_id": 19566,
-      "latitude": 19.39015,
-      "longitude": -99.05885,
+      "vehicle_id": "69520",
+      "route_id": 19499,
+      "latitude": 19.5003,
+      "longitude": -99.11894,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69519",
-      "route_id": 19500,
-      "latitude": 19.49147,
-      "longitude": -99.12047,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69407",
-      "route_id": 19562,
-      "latitude": 19.39132,
-      "longitude": -99.04714,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69406",
       "route_id": 19563,
-      "latitude": 19.39745,
-      "longitude": -99.10585,
+      "latitude": 19.38971,
+      "longitude": -99.0586,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69405",
-      "route_id": 19566,
-      "latitude": 19.38997,
-      "longitude": -99.05891,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69404",
-      "route_id": 19562,
-      "latitude": 19.39688,
-      "longitude": -99.05656,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69516",
-      "route_id": 20931,
-      "latitude": 19.40007,
-      "longitude": -99.17039,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69403",
-      "route_id": 19563,
-      "latitude": 19.39002,
-      "longitude": -99.05892,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69514",
+      "vehicle_id": "69515",
       "route_id": 19499,
-      "latitude": 19.49924,
-      "longitude": -99.11946,
+      "latitude": 19.49979,
+      "longitude": -99.11961,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69402",
+      "route_id": 19566,
+      "latitude": 19.3898,
+      "longitude": -99.05862,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "69410",
       "route_id": 19563,
-      "latitude": 19.39011,
-      "longitude": -99.05946,
+      "latitude": 19.38978,
+      "longitude": -99.05864,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69324",
-      "route_id": 19470,
-      "latitude": 19.47956,
-      "longitude": -99.0643,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69328",
-      "route_id": 19471,
-      "latitude": 19.48672,
-      "longitude": -99.1228,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69331",
-      "route_id": 19470,
-      "latitude": 19.47251,
-      "longitude": -99.06801,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69409",
-      "route_id": 19563,
-      "latitude": 19.39664,
-      "longitude": -99.09632,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69534",
-      "route_id": 19492,
-      "latitude": 19.4994,
-      "longitude": -99.11926,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69421",
       "route_id": 19563,
-      "latitude": 19.38906,
-      "longitude": -99.05783,
+      "latitude": 19.38982,
+      "longitude": -99.0586,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69532",
       "route_id": 19499,
-      "latitude": 19.49985,
-      "longitude": -99.11951,
+      "latitude": 19.50046,
+      "longitude": -99.11882,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69419",
-      "route_id": 19563,
-      "latitude": 19.38973,
-      "longitude": -99.05814,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69530",
-      "route_id": 19500,
-      "latitude": 19.36842,
-      "longitude": -99.18065,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69417",
-      "route_id": 19559,
-      "latitude": 19.47366,
-      "longitude": -99.08201,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69528",
-      "route_id": 19499,
-      "latitude": 19.49962,
-      "longitude": -99.11989,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69527",
-      "route_id": 19500,
-      "latitude": 19.41595,
-      "longitude": -99.16521,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69420",
-      "route_id": 19566,
-      "latitude": 19.38961,
-      "longitude": -99.05791,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69342",
-      "route_id": 19471,
-      "latitude": 19.47862,
-      "longitude": -99.09709,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69535",
       "route_id": 19499,
-      "latitude": 19.5006,
-      "longitude": -99.11917,
+      "latitude": 19.49973,
+      "longitude": -99.11951,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69352",
-      "route_id": 19473,
-      "latitude": 19.47917,
-      "longitude": -99.06383,
+      "vehicle_id": "69526",
+      "route_id": 19499,
+      "latitude": 19.49925,
+      "longitude": -99.11963,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "70117",
+      "vehicle_id": "69525",
+      "route_id": 19499,
+      "latitude": 19.49946,
+      "longitude": -99.12009,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "70116",
       "route_id": 19563,
-      "latitude": 19.38678,
-      "longitude": -99.05988,
+      "latitude": 19.38648,
+      "longitude": -99.05982,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70115",
-      "route_id": 19563,
-      "latitude": 19.38693,
-      "longitude": -99.05981,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70114",
-      "route_id": 19563,
-      "latitude": 19.38707,
-      "longitude": -99.05974,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70113",
-      "route_id": 19563,
-      "latitude": 19.38694,
-      "longitude": -99.05977,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "70112",
       "route_id": 19566,
-      "latitude": 19.38636,
-      "longitude": -99.05979,
+      "latitude": 19.38639,
+      "longitude": -99.0598,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69724",
       "route_id": 19564,
-      "latitude": 19.38934,
-      "longitude": -99.05932,
+      "latitude": 19.38871,
+      "longitude": -99.0593,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "69723",
+      "route_id": 19564,
+      "latitude": 19.38853,
+      "longitude": -99.05736,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "70120",
-      "route_id": 19562,
-      "latitude": 19.39138,
-      "longitude": -99.08672,
+      "route_id": 19563,
+      "latitude": 19.38722,
+      "longitude": -99.05986,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "70118",
-      "route_id": 19563,
-      "latitude": 19.38676,
-      "longitude": -99.05978,
+      "vehicle_id": "69727",
+      "route_id": 19471,
+      "latitude": 19.507,
+      "longitude": -99.19656,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69728",
       "route_id": 19471,
-      "latitude": 19.50695,
-      "longitude": -99.19648,
+      "latitude": 19.50698,
+      "longitude": -99.19662,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69737",
-      "route_id": 19470,
-      "latitude": 19.48828,
-      "longitude": -99.12687,
+      "route_id": 19475,
+      "latitude": 19.5071,
+      "longitude": -99.19643,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69738",
       "route_id": 19471,
-      "latitude": 19.50705,
-      "longitude": -99.19678,
+      "latitude": 19.50696,
+      "longitude": -99.19647,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "69740",
+      "route_id": 19471,
+      "latitude": 19.50697,
+      "longitude": -99.19651,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "69742",
+      "route_id": 19471,
+      "latitude": 19.507,
+      "longitude": -99.19667,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69743",
-      "route_id": 19470,
-      "latitude": 19.48534,
-      "longitude": -99.11861,
+      "route_id": 19471,
+      "latitude": 19.50696,
+      "longitude": -99.19645,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69747",
+      "vehicle_id": "69749",
       "route_id": 19471,
-      "latitude": 19.50698,
-      "longitude": -99.19654,
+      "latitude": 19.50688,
+      "longitude": -99.19632,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69751",
       "route_id": 19475,
       "latitude": 19.50695,
-      "longitude": -99.19653,
+      "longitude": -99.19655,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69752",
       "route_id": 19471,
-      "latitude": 19.50691,
-      "longitude": -99.19642,
+      "latitude": 19.50692,
+      "longitude": -99.19636,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69182",
       "route_id": 19471,
-      "latitude": 19.50733,
+      "latitude": 19.5074,
       "longitude": -99.1974,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69185",
       "route_id": 19471,
-      "latitude": 19.50738,
-      "longitude": -99.19742,
+      "latitude": 19.5074,
+      "longitude": -99.19744,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69250",
-      "route_id": 19582,
-      "latitude": 19.46434,
-      "longitude": -99.12644,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69189",
-      "route_id": 19470,
-      "latitude": 19.49135,
-      "longitude": -99.13615,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69192",
+      "vehicle_id": "69186",
       "route_id": 19471,
-      "latitude": 19.50734,
-      "longitude": -99.19719,
+      "latitude": 19.50667,
+      "longitude": -99.19577,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69274",
-      "route_id": 19523,
-      "latitude": 19.43065,
-      "longitude": -99.05215,
+      "vehicle_id": "69190",
+      "route_id": 19471,
+      "latitude": 19.50692,
+      "longitude": -99.19717,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69275",
-      "route_id": 19523,
-      "latitude": 19.42075,
-      "longitude": -99.06123,
+      "vehicle_id": "69193",
+      "route_id": 19471,
+      "latitude": 19.50742,
+      "longitude": -99.19738,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70089",
-      "route_id": 19564,
-      "latitude": 19.38707,
-      "longitude": -99.05976,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70090",
-      "route_id": 19567,
-      "latitude": 19.38334,
-      "longitude": -99.06535,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69284",
-      "route_id": 19523,
-      "latitude": 19.43052,
-      "longitude": -99.05228,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "70091",
       "route_id": 19564,
-      "latitude": 19.38692,
-      "longitude": -99.05994,
+      "latitude": 19.38658,
+      "longitude": -99.06003,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69291",
-      "route_id": 19522,
-      "latitude": 19.40267,
-      "longitude": -99.07422,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70101",
-      "route_id": 19563,
-      "latitude": 19.38694,
-      "longitude": -99.05992,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69298",
-      "route_id": 19522,
-      "latitude": 19.41106,
-      "longitude": -99.07583,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "75093",
-      "route_id": 19475,
-      "latitude": 19.50724,
-      "longitude": -99.1969,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69687",
@@ -2484,160 +1413,133 @@
       "longitude": -99.1317,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "69688",
-      "route_id": 19983,
-      "latitude": 19.39681,
-      "longitude": -99.10037,
+      "vehicle_id": "69442",
+      "route_id": 19492,
+      "latitude": 19.5,
+      "longitude": -99.1196,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "74993",
+      "route_id": 19566,
+      "latitude": 19.38651,
+      "longitude": -99.05988,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
+    },
+    {
+      "vehicle_id": "69691",
+      "route_id": 19564,
+      "latitude": 19.38841,
+      "longitude": -99.0572,
+      "bearing": null,
+      "speed": null,
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "75094",
       "route_id": 19471,
-      "latitude": 19.50709,
-      "longitude": -99.19685,
+      "latitude": 19.50718,
+      "longitude": -99.19678,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "75096",
+      "vehicle_id": "75180",
       "route_id": 19471,
-      "latitude": 19.50722,
-      "longitude": -99.19674,
+      "latitude": 19.50724,
+      "longitude": -99.19691,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
-      "vehicle_id": "75062",
-      "route_id": 19582,
-      "latitude": 19.49884,
-      "longitude": -99.12008,
+      "vehicle_id": "74915",
+      "route_id": 19566,
+      "latitude": 19.38938,
+      "longitude": -99.05763,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "74546",
       "route_id": 19566,
-      "latitude": 19.3894,
-      "longitude": -99.05767,
+      "latitude": 19.38927,
+      "longitude": -99.05771,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "75183",
-      "route_id": 19471,
-      "latitude": 19.50727,
-      "longitude": -99.19701,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "74518",
       "route_id": 19566,
-      "latitude": 19.38794,
-      "longitude": -99.05647,
+      "latitude": 19.38929,
+      "longitude": -99.05762,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69601",
       "route_id": 19564,
-      "latitude": 19.38827,
-      "longitude": -99.05944,
+      "latitude": 19.38841,
+      "longitude": -99.05942,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "74547",
       "route_id": 19566,
-      "latitude": 19.38939,
-      "longitude": -99.0577,
+      "latitude": 19.38938,
+      "longitude": -99.05772,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "74465",
-      "route_id": 19563,
-      "latitude": 19.38828,
-      "longitude": -99.05954,
+      "route_id": 19566,
+      "latitude": 19.38817,
+      "longitude": -99.05955,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "74191",
-      "route_id": 19563,
-      "latitude": 19.38826,
-      "longitude": -99.05953,
+      "route_id": 19566,
+      "latitude": 19.38822,
+      "longitude": -99.05936,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69585",
-      "route_id": 19522,
-      "latitude": 19.42272,
-      "longitude": -99.09171,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "69581",
-      "route_id": 19522,
-      "latitude": 19.42264,
-      "longitude": -99.09185,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "69590",
       "route_id": 19523,
-      "latitude": 19.42125,
-      "longitude": -99.05638,
+      "latitude": 19.42241,
+      "longitude": -99.09204,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70010",
-      "route_id": 20016,
-      "latitude": 19.38527,
-      "longitude": -99.04572,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     },
     {
       "vehicle_id": "70008",
-      "route_id": 20015,
-      "latitude": 19.39154,
-      "longitude": -99.0475,
-      "bearing": null,
-      "speed": null,
-      "timestamp": 1796884297
-    },
-    {
-      "vehicle_id": "70012",
       "route_id": 20016,
-      "latitude": 19.38537,
-      "longitude": -99.04565,
+      "latitude": 19.38542,
+      "longitude": -99.04591,
       "bearing": null,
       "speed": null,
-      "timestamp": 1796884297
+      "timestamp": 1796977138
     }
   ]
 }
